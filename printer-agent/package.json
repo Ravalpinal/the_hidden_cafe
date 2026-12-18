@@ -1,0 +1,10 @@
+{
+  "name": "thehiddencafe-printer-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local 80mm ESC/POS & Virtual Simulator thermal printer agent for The Hidden Cafe",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}

@@ -1,0 +1,44 @@
+export const USER_ROLES = {
+  OWNER: "OWNER",
+  MANAGER: "MANAGER",
+  STAFF: "STAFF",
+  KITCHEN: "KITCHEN",
+};
+
+export const ORDER_STATUSES = {
+  NEW: "NEW",
+  ACCEPTED: "ACCEPTED",
+  PREPARING: "PREPARING",
+  READY: "READY",
+  SERVED: "SERVED",
+  COMPLETED: "COMPLETED",
+  CANCELLED: "CANCELLED",
+};
+
+export const PAYMENT_STATUSES = {
+  PENDING: "PENDING",
+  PAID: "PAID",
+  FAILED: "FAILED",
+  REFUNDED: "REFUNDED",
+};
+
+export const PAYMENT_METHODS = {
+  CASH: "CASH",
+  UPI: "UPI",
+  CARD: "CARD",
+};
+
+export const FOOD_TYPES = {
+  VEG: "VEG",
+  NON_VEG: "NON_VEG",
+  EGG: "EGG",
+  VEGAN: "VEGAN",
+};
+
+export const PRINT_JOB_STATUSES = {
+  PENDING: "PENDING",
+  CLAIMED: "CLAIMED",
+  PRINTING: "PRINTING",
+  PRINTED: "PRINTED",
+  FAILED: "FAILED",
+};

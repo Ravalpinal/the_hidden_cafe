@@ -32,6 +32,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# uploaded local media
+/public/uploads/
+
+# local printer agent simulator outputs
+/printer-agent/printed-tickets/
+/printer-agent/.env
 
 # vercel
 .vercel
